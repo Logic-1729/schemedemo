@@ -1,0 +1,3 @@
+/home/logic/schemedemo/build/CMakeFiles/code.dir
+/home/logic/schemedemo/build/CMakeFiles/edit_cache.dir
+/home/logic/schemedemo/build/CMakeFiles/rebuild_cache.dir

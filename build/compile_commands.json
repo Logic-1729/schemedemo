@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/main.cpp.o -c /home/logic/schemedemo/src/main.cpp",
+  "file": "/home/logic/schemedemo/src/main.cpp",
+  "output": "CMakeFiles/code.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/syntax.cpp.o -c /home/logic/schemedemo/src/syntax.cpp",
+  "file": "/home/logic/schemedemo/src/syntax.cpp",
+  "output": "CMakeFiles/code.dir/src/syntax.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/RE.cpp.o -c /home/logic/schemedemo/src/RE.cpp",
+  "file": "/home/logic/schemedemo/src/RE.cpp",
+  "output": "CMakeFiles/code.dir/src/RE.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/parser.cpp.o -c /home/logic/schemedemo/src/parser.cpp",
+  "file": "/home/logic/schemedemo/src/parser.cpp",
+  "output": "CMakeFiles/code.dir/src/parser.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/expr.cpp.o -c /home/logic/schemedemo/src/expr.cpp",
+  "file": "/home/logic/schemedemo/src/expr.cpp",
+  "output": "CMakeFiles/code.dir/src/expr.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/value.cpp.o -c /home/logic/schemedemo/src/value.cpp",
+  "file": "/home/logic/schemedemo/src/value.cpp",
+  "output": "CMakeFiles/code.dir/src/value.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/evaluation.cpp.o -c /home/logic/schemedemo/src/evaluation.cpp",
+  "file": "/home/logic/schemedemo/src/evaluation.cpp",
+  "output": "CMakeFiles/code.dir/src/evaluation.cpp.o"
+},
+{
+  "directory": "/home/logic/schemedemo/build",
+  "command": "/usr/bin/c++   -std=gnu++11 -g -o CMakeFiles/code.dir/src/Def.cpp.o -c /home/logic/schemedemo/src/Def.cpp",
+  "file": "/home/logic/schemedemo/src/Def.cpp",
+  "output": "CMakeFiles/code.dir/src/Def.cpp.o"
+}
+]
